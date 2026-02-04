@@ -1,303 +1,216 @@
-# Nightreign Boss Data Enumeration & Analysis
+# 🗡️ Nightreign Boss Resolver
 
-## Final Bosses (Night 3)
+A React-based interactive tool to determine which Night 3 final boss you'll face in Nightreign based on your Night 1 and Night 2 boss encounters.
 
-### 1. Tricephalos 🐉
-- **Night 1 Options:** 2
-  - Bell Bearing Hunter
-  - Demi-Human Queen & Swordmaster
-- **Night 2 Options:** 2
-  - Fell Omen
-  - Tree Sentinel & Royal Cavalrymen
+![Nightreign Boss Resolver](https://via.placeholder.com/800x400/0f172a/60a5fa?text=Nightreign+Boss+Resolver)
 
-### 2. Gaping Jaw 🐲
-- **Night 1 Options:** 5
-  - Duke's Dear Freja
-  - Gaping Dragon
-  - Night's Cavalry
-  - Valiant Gargoyle
-  - Wormface
-- **Night 2 Options:** 3
-  - Ancient Dragon
-  - Crucible Knight & Golden Hippopotamus
-  - Outland Commander
+## ✨ Features
 
-### 3. Sentient Pest 🦂
-- **Night 1 Options:** 4
-  - Battlefield Commander
-  - Centipede Demon
-  - Smelter Demon
-  - Tibia Mariner & Those Who Live in Death
-- **Night 2 Options:** 3
-  - Draconic Tree Sentinel & Royal Cavalrymen
-  - Great Wyrm
-  - Nox Dragonkin Soldier
+-   🎯 **Smart Filtering** - Dynamically filters possible final bosses based on your selections
+-   🔍 **Interactive Boss Cards** - Expand to see all possible Night 1 & 2 paths
+-   📊 **Real-time Statistics** - See how many bosses remain as you filter
+-   🎨 **Modern UI** - Built with Tailwind CSS for a beautiful, responsive design
+-   ⚡ **Fast & Lightweight** - React + Vite for instant development and optimized builds
+-   🌐 **GitHub Pages Ready** - Automated deployment with GitHub Actions
 
-### 4. Augur 👁️
-- **Night 1 Options:** 5
-  - Gaping Dragon
-  - Grafted Monarch
-  - Smelter Demon
-  - Valiant Gargoyle
-  - Wormface
-- **Night 2 Options:** 3
-  - Full-Grown Fallingstar Beast
-  - Godskin Duo
-  - Tree Sentinel & Royal Cavalryman
+## 🚀 Quick Start
 
-### 5. Equilibrious Beast ⚖️
-- **Night 1 Options:** 5
-  - Battlefield Commander
-  - Centipede Demon
-  - Duke's Dear Freja
-  - Royal Revenant
-  - Tibia Mariner & Those Who Live in Death
-- **Night 2 Options:** 3
-  - Crucible Knight & Golden Hippopotamus
-  - Death Rite Bird
-  - Godskin Duo
+### Prerequisites
 
-### 6. Darkdrift Knight ⚔️
-- **Night 1 Options:** 5
-  - Centipede Demon
-  - Gaping Dragon
-  - Night's Cavalry
-  - Royal Revenant
-  - Wormface
-- **Night 2 Options:** 3
-  - Nameless King
-  - Nox Dragonkin Soldier
-  - Outland Commander
+-   Node.js 18+ installed
+-   npm or yarn package manager
 
-### 7. Fissure in the Fog 🌫️
-- **Night 1 Options:** 5
-  - Duke's Dear Freja
-  - Grafted Monarch
-  - Smelter Demon
-  - Tibia Mariner & Those Who Live in Death
-  - Ulcerated Tree Spirit
-- **Night 2 Options:** 3
-  - Dancer of the Boreal Valley
-  - Draconic Tree Sentinel & Royal Cavalrymen
-  - Godskin Duo
+### Installation
 
-### 8. Night Aspect 🌙
-- **Night 1 Options:** 10 (ALL POSSIBLE)
-  - Battlefield Commander
-  - Bell Bearing Hunter
-  - Centipede Demon
-  - Demi-Human Queen & Swordmaster
-  - Gaping Dragon
-  - Grafted Monarch
-  - Night's Cavalry
-  - Royal Revenant
-  - Smelter Demon
-  - Valiant Gargoyle
-- **Night 2 Options:** 8
-  - Ancient Dragon
-  - Crucible Knight & Golden Hippopotamus
-  - Dancer of the Boreal Valley
-  - Fell Omen
-  - Full-Grown Fallingstar Beast
-  - Great Wyrm
-  - Nameless King
-  - Nox Dragonkin Soldier
+```bash
+# Clone the repository
+git clone https://github.com/YOUR_USERNAME/nightreign-resolver.git
+cd nightreign-resolver
 
----
+# Install dependencies
+npm install
 
-## Night 1 Bosses (Sorted Alphabetically)
+# Start development server
+npm run dev
+```
 
-### Unique Night 1 Bosses: 11
+Open [http://localhost:5173](http://localhost:5173) to view it in your browser.
 
-1. **Battlefield Commander**
-   - Leads to: Sentient Pest, Equilibrious Beast, Night Aspect
+## 📦 Build
 
-2. **Bell Bearing Hunter**
-   - Leads to: Tricephalos, Night Aspect
+```bash
+# Create production build
+npm run build
 
-3. **Centipede Demon**
-   - Leads to: Sentient Pest, Equilibrious Beast, Darkdrift Knight, Night Aspect
+# Preview production build locally
+npm run preview
+```
 
-4. **Demi-Human Queen & Swordmaster**
-   - Leads to: Tricephalos, Night Aspect
+## 🌐 Deployment to GitHub Pages
 
-5. **Duke's Dear Freja**
-   - Leads to: Gaping Jaw, Equilibrious Beast, Fissure in the Fog
+### Option 1: Automatic Deployment (Recommended)
 
-6. **Gaping Dragon**
-   - Leads to: Gaping Jaw, Augur, Darkdrift Knight, Night Aspect
+This project includes a GitHub Actions workflow that automatically deploys to GitHub Pages on every push to `main`.
 
-7. **Grafted Monarch**
-   - Leads to: Augur, Fissure in the Fog, Night Aspect
+1. **Enable GitHub Pages in your repository:**
 
-8. **Night's Cavalry**
-   - Leads to: Gaping Jaw, Darkdrift Knight, Night Aspect
+    - Go to **Settings** → **Pages**
+    - Under **Source**, select **GitHub Actions**
 
-9. **Royal Revenant**
-   - Leads to: Equilibrious Beast, Darkdrift Knight, Night Aspect
+2. **Update `vite.config.js`:**
 
-10. **Smelter Demon**
-    - Leads to: Sentient Pest, Augur, Fissure in the Fog, Night Aspect
+    ```javascript
+    base: '/your-repo-name/', // Change this to your repository name
+    ```
 
-11. **Tibia Mariner & Those Who Live in Death**
-    - Leads to: Sentient Pest, Equilibrious Beast, Fissure in the Fog
+3. **Push to GitHub:**
 
-12. **Ulcerated Tree Spirit**
-    - Leads to: Fissure in the Fog
+    ```bash
+    git add .
+    git commit -m "Initial commit"
+    git push origin main
+    ```
 
-13. **Valiant Gargoyle**
-    - Leads to: Gaping Jaw, Augur, Night Aspect
+4. **Wait for deployment:**
+    - GitHub Actions will automatically build and deploy
+    - Your site will be available at `https://YOUR_USERNAME.github.io/nightreign-resolver/`
 
-14. **Wormface**
-    - Leads to: Gaping Jaw, Augur, Darkdrift Knight
+### Option 2: Manual Deployment
 
----
+```bash
+# Install gh-pages (if not already installed)
+npm install -D gh-pages
 
-## Night 2 Bosses (Sorted Alphabetically)
+# Deploy
+npm run deploy
+```
 
-### Unique Night 2 Bosses: 13
+## 📁 Project Structure
 
-1. **Ancient Dragon**
-   - Leads to: Gaping Jaw, Night Aspect
+```
+nightreign-resolver/
+├── .github/
+│   └── workflows/
+│       └── deploy.yml          # GitHub Actions deployment workflow
+├── src/
+│   ├── components/
+│   │   ├── BossCard.jsx        # Expandable boss card component
+│   │   ├── BossIcon.jsx        # Boss icon display component
+│   │   ├── CustomSelect.jsx    # Custom dropdown selector
+│   │   ├── ResultsPanel.jsx    # Results display panel
+│   │   └── StatsPanel.jsx      # Statistics display
+│   ├── data/
+│   │   ├── bosses.js           # Enumerated boss constants
+│   │   └── finalBosses.js      # Final boss mappings
+│   ├── lib/
+│   │   └── solver.js           # Boss resolution logic
+│   ├── App.jsx                 # Main application component
+│   ├── main.jsx                # React entry point
+│   └── index.css               # Global styles + Tailwind
+├── index.html                  # HTML entry point
+├── package.json                # Dependencies and scripts
+├── vite.config.js              # Vite configuration
+├── tailwind.config.js          # Tailwind CSS configuration
+└── README.md                   # This file
+```
 
-2. **Crucible Knight & Golden Hippopotamus**
-   - Leads to: Gaping Jaw, Equilibrious Beast, Night Aspect
+## 🛠️ Tech Stack
 
-3. **Dancer of the Boreal Valley**
-   - Leads to: Fissure in the Fog, Night Aspect
+-   **React 18** - UI framework
+-   **Vite** - Build tool and dev server
+-   **Tailwind CSS** - Utility-first CSS framework
+-   **GitHub Pages** - Free hosting
+-   **GitHub Actions** - CI/CD automation
 
-4. **Death Rite Bird**
-   - Leads to: Equilibrious Beast
+## 🎮 How to Use
 
-5. **Draconic Tree Sentinel & Royal Cavalrymen**
-   - Leads to: Sentient Pest, Fissure in the Fog
+1. **Select a Night 1 Boss** - Choose which boss you encountered on Night 1
+2. **Select a Night 2 Boss** - Choose which boss you encountered on Night 2
+3. **View Possible Bosses** - See which Night 3 final bosses are still possible
+4. **Expand for Details** - Click any boss card to see all paths leading to it
+5. **Test Paths** - Click boss tags within expanded cards to test specific combinations
 
-6. **Fell Omen**
-   - Leads to: Tricephalos, Night Aspect
+## 📊 Boss Data
 
-7. **Full-Grown Fallingstar Beast**
-   - Leads to: Augur, Night Aspect
+The project includes complete data for:
 
-8. **Godskin Duo**
-   - Leads to: Augur, Equilibrious Beast, Fissure in the Fog
+-   **8 Final Bosses** (Night 3)
+-   **14 Unique Night 1 Bosses**
+-   **13 Unique Night 2 Bosses**
 
-9. **Great Wyrm**
-   - Leads to: Sentient Pest, Night Aspect
+All boss names are enumerated to prevent typos and ensure consistency.
 
-10. **Nameless King**
-    - Leads to: Darkdrift Knight, Night Aspect
+## 🔧 Configuration
 
-11. **Nox Dragonkin Soldier**
-    - Leads to: Sentient Pest, Darkdrift Knight, Night Aspect
+### Changing Repository Name
 
-12. **Outland Commander**
-    - Leads to: Gaping Jaw, Darkdrift Knight
+If you rename your repository, update `vite.config.js`:
 
-13. **Tree Sentinel & Royal Cavalryman** / **Tree Sentinel & Royal Cavalrymen**
-    - Leads to: Tricephalos, Augur
+```javascript
+export default defineConfig({
+    plugins: [react()],
+    base: '/new-repo-name/', // Update this
+});
+```
 
----
+### Custom Domain
 
-## Statistics & Analysis
+To use a custom domain:
 
-### Coverage Analysis
+1. Add a `CNAME` file to the `public/` folder with your domain
+2. Configure your domain's DNS settings
+3. Enable custom domain in GitHub Pages settings
 
-**Night 1 Coverage:**
-- Total unique Night 1 bosses: 14
-- Most common Night 1 boss: Centipede Demon, Gaping Dragon, Smelter Demon (appear in 4 final boss paths)
-- Least common Night 1 boss: Bell Bearing Hunter, Demi-Human Queen & Swordmaster, Duke's Dear Freja, Ulcerated Tree Spirit (appear in 1-3 paths)
+## 🤝 Contributing
 
-**Night 2 Coverage:**
-- Total unique Night 2 bosses: 13
-- Most common Night 2 boss: Godskin Duo, Crucible Knight & Golden Hippopotamus, Nox Dragonkin Soldier
-- Least common Night 2 boss: Death Rite Bird (only 1 path), Outland Commander (2 paths)
+Contributions are welcome! Here's how:
 
-### Final Boss Accessibility
+1. Fork the repository
+2. Create a feature branch (`git checkout -b feature/amazing-feature`)
+3. Commit your changes (`git commit -m 'Add amazing feature'`)
+4. Push to the branch (`git push origin feature/amazing-feature`)
+5. Open a Pull Request
 
-**Easiest to Identify (Fewest Paths):**
-1. **Tricephalos**: 2 × 2 = 4 possible combinations
-2. **Sentient Pest**: 4 × 3 = 12 possible combinations
-3. **Gaping Jaw**: 5 × 3 = 15 possible combinations
-4. **Augur**: 5 × 3 = 15 possible combinations
-5. **Equilibrious Beast**: 5 × 3 = 15 possible combinations
-6. **Darkdrift Knight**: 5 × 3 = 15 possible combinations
-7. **Fissure in the Fog**: 5 × 3 = 15 possible combinations
+## 📝 Adding New Bosses
 
-**Hardest to Identify:**
-8. **Night Aspect**: 10 × 8 = 80 possible combinations (catchall boss)
+To add new bosses to the data:
 
-### Unique Boss Indicators
+1. **Add to boss enums** in `src/data/bosses.js`:
 
-**Exclusive Night 1 Bosses (Only Lead to One Final Boss):**
-- Ulcerated Tree Spirit → Fissure in the Fog only
+    ```javascript
+    export const NIGHT1_BOSSES = {
+        // ... existing bosses
+        NEW_BOSS: 'New Boss Name',
+    };
+    ```
 
-**Exclusive Night 2 Bosses (Only Lead to One Final Boss):**
-- Death Rite Bird → Equilibrious Beast only
+2. **Update final boss mappings** in `src/data/finalBosses.js`:
+    ```javascript
+    {
+      id: 'NEW_FINAL_BOSS',
+      name: 'New Final Boss',
+      icon: '🎯',
+      night1: [NIGHT1_BOSSES.NEW_BOSS],
+      night2: [NIGHT2_BOSSES.SOME_BOSS],
+    }
+    ```
 
-**Guaranteed Combinations:**
-- If you face Ulcerated Tree Spirit (N1), you're guaranteed Fissure in the Fog
-- If you face Death Rite Bird (N2) AND Ulcerated Tree Spirit (N1), impossible combination!
+## 📜 License
 
-### Disambiguation Strategies
+This project is licensed under the MIT License - see the [LICENSE](LICENSE) file for details.
 
-**Best Night 1 Choices for Narrowing Down:**
-1. Bell Bearing Hunter (2 bosses)
-2. Demi-Human Queen & Swordmaster (2 bosses)
-3. Ulcerated Tree Spirit (1 boss) - BEST
+## 🙏 Acknowledgments
 
-**Best Night 2 Choices for Narrowing Down:**
-1. Death Rite Bird (1 boss) - BEST
-2. Fell Omen (2 bosses)
-3. Ancient Dragon (2 bosses)
+-   Game data from Nightreign
+-   Built with modern web technologies
+-   Deployed on GitHub Pages
+
+## 📧 Contact
+
+Minky - [@minkylg2d](https://x.com/minkylg2d)
+
+Project Link: [https://github.com/huutinhlg2d/NightReignHiddenBossResolver](https://github.com/huutinhlg2d/NightReignHiddenBossResolver)
 
 ---
 
-## Logic Improvements Implemented
-
-### 1. **Dynamic Filtering**
-   - Options are filtered in real-time based on current selections
-   - Invalid combinations are automatically excluded
-   - Shows count of possible final bosses for each option
-
-### 2. **Visual Feedback**
-   - Shows affected final bosses immediately when selecting a night boss
-   - Color-coded results with clear hierarchy
-   - Smooth transitions and hover effects
-
-### 3. **Progressive Disclosure**
-   - Stats panel shows current filter status
-   - Clear indication of how many bosses remain
-   - Empty state with helpful message
-
-### 4. **Better Data Organization**
-   - Pre-computed lookup maps for performance
-   - Sorted options for easier scanning
-   - Boss count indicators in dropdown
-
-### 5. **Enhanced UX Features**
-   - Individual clear buttons for each selection
-   - Reset all button when filters are active
-   - Responsive design for mobile
-   - Tooltips and contextual help
-   - Icons for visual identification
-
-### 6. **Information Architecture**
-   - Boss cards show path complexity (number of options)
-   - Stats panel provides overview
-   - Footer with usage tips
-   - Clear visual hierarchy
-
----
-
-## Recommended Future Enhancements
-
-1. **Search/Filter**: Add text search for boss names
-2. **Reverse Lookup**: Show all paths to reach a specific final boss
-3. **Probability Calculator**: Show likelihood based on boss pool sizes
-4. **History Tracking**: Remember previous sessions
-5. **Share Feature**: Generate URL with current selection
-6. **Night 1+2 Combinations**: Show all valid combinations in a matrix
-7. **Boss Details**: Add lore, difficulty ratings, or rewards
-8. **Mobile App**: PWA version for offline use
-9. **Community Data**: Track which bosses players encounter most
-10. **Path Visualization**: Tree diagram showing all possible paths
+Made with ⚔️ by the Nightreign community
